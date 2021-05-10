@@ -1,6 +1,8 @@
 Java Spring Questions & Answers
 NUMBER	QUESTION
 0.1     What is ContentNegotiationStrategy?
+0.2     What is the Configuration needed for implementing Spring-Security?
+0.3     How to process messages streams?
  	Spring
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
