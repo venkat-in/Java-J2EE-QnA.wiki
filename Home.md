@@ -1,5 +1,6 @@
 Java Spring Questions & Answers
 NUMBER	QUESTION
+0.1     What is ContentNegotiationStrategy?
  	Spring
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
