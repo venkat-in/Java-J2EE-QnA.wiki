@@ -3,6 +3,10 @@ NUMBER	QUESTION
 0.1     What is ContentNegotiationStrategy?
 0.2     What is the Configuration needed for implementing Spring-Security?
 0.3     How to process messages streams?
+0.4     What is Spring Auto-Configuration?
+0.5     Bean scopes Spring? What is the default scope of a Transaction? How many scopes?
+0.6     SortedSet?
+0.7     How does Java8 supports backward Compatibility?
  	Spring
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
