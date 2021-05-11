@@ -9,6 +9,7 @@ NUMBER	QUESTION
 0.7     How does Java8 supports backward Compatibility?
 0.8     Is Java “pass-by-reference” or “pass-by-value?
 0.9     How many String objects are created? String s = new String("venkat");
+0.10    Java Hostspot VM memory mgmt: What is Stack? Heap?
  	Spring
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
