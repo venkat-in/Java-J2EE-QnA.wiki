@@ -7,6 +7,8 @@ NUMBER	QUESTION
 0.5     Bean scopes Spring? What is the default scope of a Transaction? How many scopes?
 0.6     SortedSet?
 0.7     How does Java8 supports backward Compatibility?
+0.8     Is Java “pass-by-reference” or “pass-by-value?
+0.9     How many String objects are created? String s = new String("venkat");
  	Spring
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
