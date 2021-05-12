@@ -1,5 +1,8 @@
 Java Spring Questions & Answers
 NUMBER	QUESTION
+        SQL
+0.0.1   SELECT TOP 1 FROM (SELECT DISTINCT TOP 3 SALARY FROM #Employee ORDER BY SALARY) AS TMP ORDER BY SALARY;
+0.0.2   SELECT SALARY FROM Employee ORDER BY SALARY LIMIT 2,1;
 0.1     What is ContentNegotiationStrategy?
 0.2     What is the Configuration needed for implementing Spring-Security?
 0.3     How to process messages streams?
