@@ -22,6 +22,7 @@ NUMBER	QUESTION
 0.9     How many String objects are created? String s = new String("venkat");
 0.10    Java Hostspot VM memory mgmt: What is Stack? Heap?
  	Spring
+1.0     What is Setter Injection/ Constructor Injection?
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
 1.3	What is IOC (Inversion of Control)?
