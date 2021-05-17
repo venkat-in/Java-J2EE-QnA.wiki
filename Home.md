@@ -1,3 +1,9 @@
+# Hibernate
+1.      What is Lazy Loading?
+2.      How do you implement @ManytoOne relationship?
+3.      Tell me about Second Level Caching?
+# Core Java QUESTIONS
+1. Diff b/w map() & flatMap()?
 Design Patterns:
 1.     Transfer Object/Business Object?
 Java Spring Questions & Answers
