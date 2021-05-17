@@ -3,7 +3,14 @@
 2.      How do you implement @ManytoOne relationship?
 3.      Tell me about Second Level Caching?
 # Core Java QUESTIONS
-1. Diff b/w map() & flatMap()?
+1.       Diff b/w map() & flatMap()?
+2.       What is the significance of SerialVersionUID? What happens if it is not there?
+         Some Serialization Questions Below:
+         (While serializing you want some of the members not to serialize? How do you achieve it?
+         What will happen if one of the members in the class doesn't implement Serializable interface?
+         Suppose you have a class which you serialized it and stored in persistence and later modified that class to add a new field. What will happen if 
+         you deserialize the object already serialized?)
+
 Design Patterns:
 1.     Transfer Object/Business Object?
 Java Spring Questions & Answers
