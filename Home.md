@@ -10,6 +10,7 @@
          What will happen if one of the members in the class doesn't implement Serializable interface?
          Suppose you have a class which you serialized it and stored in persistence and later modified that class to add a new field. What will happen if 
          you deserialize the object already serialized?)
+3.       Volatile Keyword in java?
 
 Design Patterns:
 1.     Transfer Object/Business Object?
@@ -29,6 +30,7 @@ NUMBER	QUESTION
 0.9     How many String objects are created? String s = new String("venkat");
 0.10    Java Hostspot VM memory mgmt: What is Stack? Heap?
  	Spring
+1.0.1   BeanFactory Vs ApplicationContext?
 1.0     What is Setter Injection/ Constructor Injection?
 1.1	What is Loose Coupling?
 1.2	What is a Dependency?
