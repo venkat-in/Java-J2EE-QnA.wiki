@@ -1,3 +1,5 @@
+# Real Time Code Examples:
+1.      How to convert Database Entity Objects to Client applications( convert to DTO & send DTO as JSON).
 # Hibernate
 1.      What is Lazy Loading?
 2.      How do you implement @ManytoOne relationship?
