@@ -1,3 +1,9 @@
+#   JPMC
+1.     How to avoid repository/datasource classes when building spring applicayion provided the spring-data dependencies given in pom.xml?
+2.     Diff b/w @Component @Bean?
+       ApplicationContext.getBean(id/@component name...)
+3.     How to externalize the configuration?
+4.     Explain Design Pattern: Front Controller?
 # Real Time Code Examples:
 1.      How to convert Database Entity Objects to Client applications( convert to DTO & send DTO as JSON).
 # Hibernate
