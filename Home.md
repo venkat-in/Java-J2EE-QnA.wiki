@@ -1,3 +1,22 @@
+A class defined in sping context & obj life cycle maintained by spring container is called Spring Bean.
+
+Spring Container provide DI:
+1. How many types of dependencies can exist in bean?
+	3 types of dependencies
+	value types ---> @Value
+	reference type -------> @Autowired
+	Collection type
+	
+2. How many types of Dependency Injections?
+ setter
+constructor
+lookup
+interface 
+ 
+3.Bean Life-cycle?
+ init()
+ --
+ destroy()
 #   JPMC
 1.     How to avoid repository/datasource classes when building spring applicayion provided the spring-data dependencies given in pom.xml?
 2.     Diff b/w @Component @Bean?
