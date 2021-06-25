@@ -1,3 +1,16 @@
+--java notes -----
+
+1. We can have abstract classes without any abstract methods in it.
+2. Abstract classes can also have final methods(those cannot be overridden in imp class)
+3. Abstarct class can contain constructor
+4. Construtor of abstract class is called when an instance of implementation class created.
+5. We Cannot create instance of abstract class directly, we can have a reference of an object to abstarct class
+6. Why we cannot create object to abstarct class directly? -> Compile time error!
+7. static methods in abstract class can be defined and called by any implementation class.
+   abstract methods can not be static
+8. abstract classes are incomplete classes, hene cannot make them final
+9.We can’t instantiate an abstract class. Then why constructors are allowed in abstract class
+
 A class defined in sping context & obj life cycle maintained by spring container is called Spring Bean.
 
 Spring Container provide DI:
